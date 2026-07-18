@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1784344769994,
+  "timestamp": 1784348229223,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -13,9 +13,9 @@
       "urls": [
         "/favicon.ico",
         "/index.html",
-        "/main-JFT4FNDS.js",
+        "/main-F325GEC5.js",
         "/manifest.webmanifest",
-        "/styles-OBOIP2U7.css"
+        "/styles-KBTAT7QD.css"
       ],
       "patterns": []
     },
@@ -50,10 +50,10 @@
     "/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
     "/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
     "/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
-    "/index.html": "5f2859a4de506762b04cb408f63e65ea978d11a6",
-    "/main-JFT4FNDS.js": "16c289e8e0f0755470db52eb5a1bb1a67261f4d2",
+    "/index.html": "98a20f54b050eb2ef2601f39d665bb745b1746c8",
+    "/main-F325GEC5.js": "bcf6d49c54faab03f95909c8603b19f677614465",
     "/manifest.webmanifest": "df7956c945464600c49469e588a9b3fed9ae153a",
-    "/styles-OBOIP2U7.css": "9c6d4661f8b0774aef9316503df51803ab5aac9c"
+    "/styles-KBTAT7QD.css": "c29eac4c167fdde443973355cb847c51fb3f9cdc"
   },
   "navigationUrls": [
     {
